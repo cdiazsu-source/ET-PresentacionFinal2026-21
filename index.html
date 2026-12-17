@@ -120,15 +120,28 @@
 <!-- 8. ET EN MARCHA -->
 <section class="slide s-content" data-title="ET en Marcha">
   <header class="bar"><h2>ET en Marcha</h2></header>
-  <div class="body two wide-a">
-    <div class="col-a prose">
-      <p>Prototipo que <b>centraliza la realización de proyectos y el seguimiento de datos</b>, para dar trazabilidad y robustez a proyectos complejos.</p>
-      <p>Se alimenta de los proyectos del área, organizados por <b>líneas de trabajo</b>, para entender cómo fluye el trabajo e identificar <b>cuellos de botella</b>.</p>
+  <div class="body etm">
+    <p class="etm-lead">Prototipo que <b>centraliza la realización de proyectos y el seguimiento de datos</b>, organizados por <b>líneas de trabajo</b>, para dar trazabilidad y robustez e identificar <b>cuellos de botella</b>.</p>
+    <div class="etm-bar">
+      <div class="tabs" role="tablist" aria-label="Vista de ET en Marcha">
+        <button role="tab" aria-selected="true" aria-controls="etm-m" id="tetm-m">Vista Master</button>
+        <button role="tab" aria-selected="false" aria-controls="etm-j" id="tetm-j" tabindex="-1">Vista Junior</button>
+      </div>
+      <div class="etm-pills">
+        <span class="pill">Centraliza proyectos</span>
+        <span class="pill">Trazabilidad de datos</span>
+        <span class="pill">Cuellos de botella</span>
+      </div>
     </div>
-    <div class="col-b stack">
-      <span class="pill">Centraliza proyectos</span>
-      <span class="pill">Trazabilidad de datos</span>
-      <span class="pill">Cuellos de botella</span>
+    <div class="tabpanel etm-grid" id="etm-m" role="tabpanel" aria-labelledby="tetm-m">
+      <figure><img src="assets/etm/m-panel.webp" alt="Panel principal de ET en Marcha en la vista Master" data-zoom><figcaption>Panel principal: integrantes y proyectos</figcaption></figure>
+      <figure><img src="assets/etm/m-proyecto.webp" alt="Ficha de un proyecto en la vista Master" data-zoom><figcaption>Ficha de proyecto: estado, urgencia y responsable</figcaption></figure>
+      <figure><img src="assets/etm/m-sala1.webp" alt="Plano de la Sala 1 con los equipos y su software" data-zoom><figcaption>Sala 1: plano y software por equipo</figcaption></figure>
+    </div>
+    <div class="tabpanel etm-grid" id="etm-j" role="tabpanel" aria-labelledby="tetm-j" hidden>
+      <figure><img src="assets/etm/j-bienvenida.webp" alt="Pantalla de bienvenida de un monitor Junior con sus proyectos y su avance" data-zoom><figcaption>Bienvenida: sus proyectos y su avance</figcaption></figure>
+      <figure><img src="assets/etm/j-panel.webp" alt="Panel principal en la vista Junior" data-zoom><figcaption>Panel del Junior: su nota y su equipo</figcaption></figure>
+      <figure><img src="assets/etm/j-horario.webp" alt="Mis horas y mi horario en la vista Junior" data-zoom><figcaption>Mi horario: horas y bloques de oficina</figcaption></figure>
     </div>
   </div>
 </section>
