@@ -137,7 +137,8 @@
 
 <!-- 8. ET EN MARCHA -->
 <section class="slide s-content" data-title="ET en Marcha">
-  <header class="bar"><h2>ET en Marcha</h2></header>
+  <header class="bar"><h2>ET en Marcha</h2>
+    <a class="btn-proj" href="https://github.com/cdiazsu-source/UIFCE-2026-2-Estrategias-Tecnologicas-" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body etm">
     <p class="etm-lead">Prototipo que <b>centraliza la realización de proyectos y el seguimiento de datos</b>, organizados por <b>líneas de trabajo</b>, para dar trazabilidad y robustez e identificar <b>cuellos de botella</b>.</p>
     <div class="etm-bar">
@@ -220,42 +221,36 @@
 
 <!-- 10. IDENTIDAD VISUAL -->
 <section class="slide s-content" data-title="Identidad visual de las áreas">
-  <header class="bar"><h2>Identidad visual de las áreas</h2></header>
-  <div class="body two narrow-a">
-    <div class="col-a prose small">
+  <header class="bar"><h2>Identidad visual de las áreas</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/ET---NuevosLogosUIFCE-Ruletas/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
+  <div class="body idv">
+    <div class="idv-video">
+      <div class="vid-box">
+        <video id="ruleta-video" muted playsinline loop preload="none" poster="assets/ruleta/poster.webp" data-src="assets/ruleta/recorrido.mp4" aria-label="Ruleta de la UIFCE: se detiene en cada una de las siete áreas"></video>
+        <div class="vid-bar">
+          <button type="button" class="reel-btn vid-play" aria-pressed="false">Pausar</button>
+          <button type="button" class="reel-btn vid-restart">Reiniciar</button>
+          <button type="button" class="reel-btn vid-sound" aria-pressed="false">Activar sonido</button>
+          <span>La ruleta se detiene en cada una de las siete áreas</span>
+        </div>
+      </div>
+    </div>
+    <div class="idv-side">
       <p>Como parte del Acompañamiento Interárea se consolidó la identidad de cada área con un <b>sistema de marca</b>:</p>
       <ul class="list tight">
         <li>Logos de la UIFCE y de sus siete áreas, en cuatro variantes</li>
         <li>Animaciones y ruletas</li>
-        <li>Manual de marca</li>
-        <li>Guía de comunicación entre áreas</li>
+        <li>Manual de marca y guía de comunicación</li>
         <li>Ficha de una página por área</li>
       </ul>
-    </div>
-    <div class="col-b mid reel-wrap">
-      <div class="reel" aria-label="Logos de la UIFCE y de sus siete áreas">
-        <ul class="reel-track" id="reel-track">
-          <li class="reel-card"><img src="assets/logos/unidad.svg" alt="UIFCE · Unidad de Informática" loading="lazy"><span>Unidad de Informática</span></li>
-          <li class="reel-card"><img src="assets/logos/apoyos-academicos.webp" alt="Apoyos Académicos" loading="lazy"><span>Apoyos Académicos</span></li>
-          <li class="reel-card"><img src="assets/logos/coordinacion.webp" alt="Coordinación" loading="lazy"><span>Coordinación</span></li>
-          <li class="reel-card"><img src="assets/logos/cursos-libres.webp" alt="Cursos Libres" loading="lazy"><span>Cursos Libres</span></li>
-          <li class="reel-card"><img src="assets/logos/desarrollo.webp" alt="Desarrollo" loading="lazy"><span>Desarrollo</span></li>
-          <li class="reel-card"><img src="assets/logos/estrategias-tecnologicas.webp" alt="Estrategias Tecnológicas" loading="lazy"><span>Estrategias Tecnológicas</span></li>
-          <li class="reel-card"><img src="assets/logos/gestion-del-conocimiento.webp" alt="Gestión del Conocimiento" loading="lazy"><span>Gestión del Conocimiento</span></li>
-          <li class="reel-card"><img src="assets/logos/virtualizacion.webp" alt="Virtualización" loading="lazy"><span>Virtualización</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/unidad.svg" alt="" loading="lazy"><span>Unidad de Informática</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/apoyos-academicos.webp" alt="" loading="lazy"><span>Apoyos Académicos</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/coordinacion.webp" alt="" loading="lazy"><span>Coordinación</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/cursos-libres.webp" alt="" loading="lazy"><span>Cursos Libres</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/desarrollo.webp" alt="" loading="lazy"><span>Desarrollo</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/estrategias-tecnologicas.webp" alt="" loading="lazy"><span>Estrategias Tecnológicas</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/gestion-del-conocimiento.webp" alt="" loading="lazy"><span>Gestión del Conocimiento</span></li>
-          <li class="reel-card" aria-hidden="true"><img src="assets/logos/virtualizacion.webp" alt="" loading="lazy"><span>Virtualización</span></li>
-        </ul>
-      </div>
-      <div class="reel-bar">
-        <button type="button" id="reel-toggle" class="reel-btn" aria-pressed="false" aria-controls="reel-track">Pausar</button>
-        <span>Logos de la UIFCE y de sus siete áreas</span>
+      <div class="reel-wrap idv-reel">
+        <div class="reel" aria-label="Logos de la UIFCE y de sus siete áreas">
+          <ul class="reel-track" id="reel-track"><li class="reel-card"><img src="assets/logos/unidad.svg" alt="Unidad de Informática" loading="lazy"></li><li class="reel-card"><img src="assets/logos/apoyos-academicos.webp" alt="Apoyos Académicos" loading="lazy"></li><li class="reel-card"><img src="assets/logos/coordinacion.webp" alt="Coordinación" loading="lazy"></li><li class="reel-card"><img src="assets/logos/cursos-libres.webp" alt="Cursos Libres" loading="lazy"></li><li class="reel-card"><img src="assets/logos/desarrollo.webp" alt="Desarrollo" loading="lazy"></li><li class="reel-card"><img src="assets/logos/estrategias-tecnologicas.webp" alt="Estrategias Tecnológicas" loading="lazy"></li><li class="reel-card"><img src="assets/logos/gestion-del-conocimiento.webp" alt="Gestión del Conocimiento" loading="lazy"></li><li class="reel-card"><img src="assets/logos/virtualizacion.webp" alt="Virtualización" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/unidad.svg" alt="" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/apoyos-academicos.webp" alt="" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/coordinacion.webp" alt="" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/cursos-libres.webp" alt="" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/desarrollo.webp" alt="" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/estrategias-tecnologicas.webp" alt="" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/gestion-del-conocimiento.webp" alt="" loading="lazy"></li><li class="reel-card" aria-hidden="true"><img src="assets/logos/virtualizacion.webp" alt="" loading="lazy"></li></ul>
+        </div>
+        <div class="reel-bar">
+          <button type="button" id="reel-toggle" class="reel-btn" aria-pressed="false" aria-controls="reel-track">Pausar</button>
+          <span>Logos de la UIFCE y de sus áreas</span>
+        </div>
       </div>
     </div>
   </div>
@@ -280,7 +275,8 @@
 
 <!-- 12. LINKEDIN -->
 <section class="slide s-content" data-title="Propuesta de difusión: LinkedIn">
-  <header class="bar"><h2>Propuesta de difusión: LinkedIn</h2></header>
+  <header class="bar"><h2>Propuesta de difusión: LinkedIn</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/MejoraTuPerfilUIFCE/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body two">
     <div class="col-a prose small">
       <p>Principal red de <b>difusión y retención de talento</b> de la Unidad</p>
@@ -333,7 +329,8 @@
 
 <!-- 14. HACKS -->
 <section class="slide s-content" data-title="Hacks UIFCE: guiones divulgativos">
-  <header class="bar"><h2>Hacks UIFCE: guiones divulgativos</h2></header>
+  <header class="bar"><h2>Hacks UIFCE: guiones divulgativos</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/ET-Producci-nContenidoJr2026-2s/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body two wide-a">
     <ul class="list col-a">
       <li>Investigación y generación de <b>guiones con potencial divulgativo</b> sobre contenido relevante para la Unidad</li>
@@ -350,7 +347,8 @@
 
 <!-- 15. NOTICIAS Y BOLETÍN -->
 <section class="slide s-content" data-title="Noticias UIFCE y Boletín UIFCE">
-  <header class="bar"><h2>Noticias UIFCE y Boletín UIFCE</h2></header>
+  <header class="bar"><h2>Noticias UIFCE y Boletín UIFCE</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/ET-BoletinUIFCE1/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body two wide-a">
     <div class="col-a prose small xs">
       <h3>Noticias UIFCE</h3>
@@ -372,7 +370,8 @@
 
 <!-- 16. MICROTALLERES -->
 <section class="slide s-content" data-title="Microtalleres">
-  <header class="bar"><h2>Microtalleres</h2></header>
+  <header class="bar"><h2>Microtalleres</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/ET-Microtalleres-QuickBooks-Angelica/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body two wide-a">
     <div class="col-a">
       <div class="duo left">
@@ -437,12 +436,14 @@
 
 <!-- 19. CARTELERA -->
 <section class="slide s-content" data-title="Cartelera de Apoyos Académicos">
-  <header class="bar"><h2>Cartelera de Apoyos Académicos</h2></header>
+  <header class="bar"><h2>Cartelera de Apoyos Académicos</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/2026-2s-ET-ApoyosAcademicos/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body two narrow-a">
-    <ul class="list col-a">
-      <li>Se diseñó y entregó la <b>cartelera de Apoyos Académicos</b>, en versión física y virtual</li>
+    <ul class="list col-a l27">
+      <li>Se diseñó y entregó la <b>cartelera de Apoyos Académicos</b>, física y virtual</li>
+      <li>Se creó una <b>página web con la cartelera virtual</b></li>
       <li>Identidad propia: logo, tarjetas por herramienta y cartelera</li>
-      <li>Da a conocer en la Facultad el <b>software con acompañamiento</b> disponible</li>
+      <li>Da a conocer el <b>software con acompañamiento</b> disponible</li>
     </ul>
     <figure class="col-b">
       <img src="assets/cartelera.webp" alt="Cartelera física de Apoyos Académicos" data-zoom>
@@ -453,7 +454,8 @@
 
 <!-- 20. CURSOS LIBRES -->
 <section class="slide s-content" data-title="Cursos Libres">
-  <header class="bar"><h2>Cursos Libres</h2></header>
+  <header class="bar"><h2>Cursos Libres</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/2026-2s-ET-OfertaCursosLibres/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body cl">
     <div class="trio">
       <span class="pill"><span data-count="3">3</span> lanzamientos</span>
@@ -480,10 +482,11 @@
           <ul class="list tight sm cols2"><li>Excel Básico</li><li>Python y R</li><li>Power BI Avanzado</li></ul>
         </div>
         <p class="note">Por curso: una pieza para televisores, cuatro para redes y un video</p>
+        <p class="note">Se publica en una <b>cartelera virtual</b> (página web)</p>
       </div>
       <figure class="col-b">
         <img src="assets/cursos.webp" alt="Sitio de la oferta de Cursos Libres 2026-2" data-zoom>
-        <figcaption>Oferta de Cursos Libres 2026-2</figcaption>
+        <figcaption>Cartelera virtual de Cursos Libres 2026-2</figcaption>
       </figure>
     </div>
   </div>
@@ -506,7 +509,8 @@
 
 <!-- 22. MICROSITIO Y BLOG -->
 <section class="slide s-content" data-title="Micrositio y Blog UIFCE">
-  <header class="bar"><h2>Micrositio y Blog UIFCE</h2></header>
+  <header class="bar"><h2>Micrositio y Blog UIFCE</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/ET-FotosMicrotisio/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body two narrow-a">
     <ul class="list col-a small-list">
       <li><b>Tres páginas web estáticas:</b> Cursos Libres, Apoyos Académicos y eventos</li>
@@ -522,7 +526,8 @@
 
 <!-- 23. MEMORIA Y DOCUMENTACIÓN -->
 <section class="slide s-content" data-title="Memoria y documentación">
-  <header class="bar"><h2>Memoria y documentación</h2></header>
+  <header class="bar"><h2>Memoria y documentación</h2>
+    <a class="btn-proj" href="https://cdiazsu-source.github.io/ET-FotosMicrotisio/" target="_blank" rel="noopener" aria-label="Ver proyecto (se abre en una pestaña nueva)">Ver proyecto <span aria-hidden="true">↗</span></a></header>
   <div class="body two wide-a">
     <ul class="list m col-a">
       <li><b>Drive:</b> propuesta de reorganización presentada a Gestión del Conocimiento y aplicada con su apoyo</li>

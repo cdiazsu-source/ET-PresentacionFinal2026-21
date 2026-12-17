@@ -88,8 +88,38 @@
       history.replaceState(null, "", "#" + (n + 1));
     }
     countUp(slides[n]);
+    playVideos(slides[n]);
     showControls();
   }
+  /* ---------- Video de la ruleta: se reproduce solo en la diapositiva activa ---------- */
+  var reduceMotion = reduced;
+  function playVideos(active) {
+    Array.prototype.forEach.call(document.querySelectorAll("#deck video"), function (v) {
+      var on = active.contains(v);
+      if (on) {
+        if (!v.getAttribute("src") && v.dataset.src) { v.preload = "auto"; v.src = v.dataset.src; }
+        if (!reduceMotion && !v.dataset.userPaused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      } else { v.pause(); }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".vid-box"), function (box) {
+    var v = box.querySelector("video"), play = box.querySelector(".vid-play"), rs = box.querySelector(".vid-restart"), snd = box.querySelector(".vid-sound");
+    function label() { play.textContent = v.paused ? "Reproducir" : "Pausar"; play.setAttribute("aria-pressed", v.paused); }
+    v.addEventListener("play", label); v.addEventListener("pause", label);
+    play.addEventListener("click", function () {
+      if (!v.getAttribute("src") && v.dataset.src) { v.preload = "auto"; v.src = v.dataset.src; }
+      if (v.paused) { delete v.dataset.userPaused; v.play(); } else { v.dataset.userPaused = "1"; v.pause(); }
+    });
+    rs.addEventListener("click", function () {
+      if (!v.getAttribute("src") && v.dataset.src) { v.preload = "auto"; v.src = v.dataset.src; }
+      v.currentTime = 0; delete v.dataset.userPaused; v.play();
+    });
+    snd.addEventListener("click", function () {
+      v.muted = !v.muted; snd.setAttribute("aria-pressed", !v.muted); snd.textContent = v.muted ? "Activar sonido" : "Silenciar";
+    });
+    if (reduceMotion) label();
+  });
+
   function next() { go(current + 1); }
   function prev() { go(current - 1); }
 
@@ -225,7 +255,7 @@
   });
 
   /* ---------- Carretes: pausar y reanudar ---------- */
-  Array.prototype.forEach.call(document.querySelectorAll(".reel-btn"), function (btn) {
+  Array.prototype.forEach.call(document.querySelectorAll(".reel-wrap .reel-btn"), function (btn) {
     btn.addEventListener("click", function () {
       var wrap = btn.closest(".reel-wrap");
       var paused = wrap.classList.toggle("paused");
