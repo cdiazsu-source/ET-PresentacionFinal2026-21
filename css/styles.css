@@ -332,6 +332,17 @@ figcaption { margin-top: 8px; font-size: 18px; color: var(--gray); text-align: c
   .reel { -webkit-mask-image: none; mask-image: none; }
 }
 
+/* ---------- Carrete de perfiles de LinkedIn ---------- */
+.lk-wrap { align-self: stretch; }
+.lk-reel .reel-track { gap: 16px; padding: 16px 8px; animation-duration: 90s; }
+.lk-reel .reel-card { flex: 0 0 300px; height: 168px; padding: 0; overflow: hidden; border-radius: 10px; justify-content: flex-start; }
+.lk-reel .reel-card img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: top left; }
+@keyframes lkreel { to { transform: translateX(calc(-50% - 8px)); } }
+.lk-reel .reel-track { animation-name: lkreel; }
+.ov-thumb .lk-reel .reel-track { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .lk-reel .reel-card { flex-basis: 200px; height: 112px; } }
+@media print { .lk-reel .reel-card { flex-basis: 200px; height: 112px; } }
+
 /* ---------- ET en Marcha: capturas por perfil ---------- */
 .etm-lead { margin: 0 0 14px; font-size: 27px; line-height: 1.3; }
 .etm-bar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 12px; }

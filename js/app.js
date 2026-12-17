@@ -224,16 +224,15 @@
     });
   });
 
-  /* ---------- Carrete de logos: pausar y reanudar ---------- */
-  var reelBtn = document.getElementById("reel-toggle");
-  if (reelBtn) {
-    reelBtn.addEventListener("click", function () {
-      var wrap = reelBtn.closest(".reel-wrap");
+  /* ---------- Carretes: pausar y reanudar ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".reel-btn"), function (btn) {
+    btn.addEventListener("click", function () {
+      var wrap = btn.closest(".reel-wrap");
       var paused = wrap.classList.toggle("paused");
-      reelBtn.setAttribute("aria-pressed", paused);
-      reelBtn.textContent = paused ? "Reanudar" : "Pausar";
+      btn.setAttribute("aria-pressed", paused);
+      btn.textContent = paused ? "Reanudar" : "Pausar";
     });
-  }
+  });
 
   /* ---------- Teclado ---------- */
   document.addEventListener("keydown", function (e) {
