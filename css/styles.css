@@ -73,8 +73,8 @@ button { font: inherit; color: inherit; }
 
 /* ---------- Portada ---------- */
 .s-cover { background: var(--blue); }
-.cv-left { position: absolute; left: 54px; top: 0; width: 660px; height: 614px; display: flex; align-items: center; }
-.cv-left h1 { margin: 0; font-size: 72px; line-height: 1.08; font-weight: 700; color: var(--yellow); }
+.cv-left { position: absolute; left: 54px; top: 0; width: 660px; height: 560px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+.cv-left h1 { margin: 0; font-size: 58px; line-height: 1.08; font-weight: 700; color: var(--yellow); }
 .cv-right {
   position: absolute; right: 0; top: 0; width: 425px; height: 614px; background: var(--foot); color: #fff;
   padding: 36px 36px 0; text-align: center;
@@ -524,3 +524,10 @@ figcaption { margin-top: 8px; font-size: 18px; color: var(--gray); text-align: c
 .ov-thumb .seat { animation: none !important; }
 @media (prefers-reduced-motion: reduce) { .sala-plan svg.intro .seat { animation: none; } .sala-plan .cur { transition: none; } }
 @media print { .sala-plan .cur, .sala-plan .pulse { display: none; } }
+
+/* ---------- Portada: QR para seguir la presentación ---------- */
+.cv-qr { display: flex; align-items: center; gap: 24px; text-decoration: none; color: #fff; }
+.cv-qr-svg { flex: none; width: 345px; height: 345px; border-radius: 20px; background: #fff; box-shadow: 0 10px 28px rgba(0, 0, 0, .35); }
+.cv-qr-t { font-size: 24px; line-height: 1.3; }
+.cv-qr-t b { display: block; font-size: 31px; line-height: 1.15; color: var(--yellow); margin-bottom: 6px; }
+.cv-qr-t small { display: block; margin-top: 14px; font-size: 16px; line-height: 1.3; color: #cfe0f3;  }
