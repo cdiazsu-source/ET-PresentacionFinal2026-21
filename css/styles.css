@@ -385,3 +385,14 @@ figcaption { margin-top: 8px; font-size: 18px; color: var(--gray); text-align: c
 .ov-thumb .donut-wrap .d { transform: rotate(-90deg); }
 @media (prefers-reduced-motion: reduce) { .seg { transform: none; transition: none; } }
 @media print { .seg { transform: none !important; } }
+
+/* ---------- 19 proyectos al 100 % ---------- */
+.pj { display: flex; flex-direction: column; gap: 18px; }
+.pj-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: start; }
+.pj-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 14px 10px; }
+.pj-card h3 { margin: 0 0 8px; font-size: 21px; line-height: 1.15; color: var(--navy); }
+.pj-card h3 small { display: block; margin-top: 3px; font-size: 16px; font-weight: 500; color: var(--gray); }
+.pj-card ul { list-style: none; margin: 0; padding: 0; }
+.pj-card li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 0; border-top: 1px solid #e6e9f0; font-size: 18px; line-height: 1.15; color: var(--ink); }
+.pj-card li::before { content: none; }
+.pj-card li b { flex: none; background: var(--navy); color: var(--yellow); border-radius: 12px; padding: 2px 9px; font-size: 15px; }
