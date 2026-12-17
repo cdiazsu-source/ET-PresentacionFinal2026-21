@@ -2,7 +2,7 @@
 
 Presentación interactiva del informe final del área de **Estrategias Tecnológicas**, Unidad de Informática de la Facultad de Ciencias Económicas, Universidad Nacional de Colombia (UIFCE), semestre 2026-2.
 
-Es la versión web de la presentación de 27 diapositivas, hecha solo con HTML, CSS y JavaScript, sin librerías ni proceso de compilación.
+Es la versión web de la presentación de 28 diapositivas, hecha solo con HTML, CSS y JavaScript, sin librerías ni proceso de compilación.
 
 ## Cómo verla
 
@@ -18,16 +18,17 @@ Es la versión web de la presentación de 27 diapositivas, hecha solo con HTML, 
 | Vista general | Tecla `G` o botón ▦ |
 | Pantalla completa | Tecla `F` o botón ⛶ |
 | Ampliar una imagen | Clic sobre ella (Esc para cerrar) |
-| Cursos Libres | En la diapositiva 20, pestañas con los tres lanzamientos |
+| Cursos Libres | En la diapositiva 21, pestañas con los tres lanzamientos |
+| Gráficas de proyectos | En la diapositiva 9, barras por estado de las categorías de articulación con las demás áreas y una dona con el estado de los 61 proyectos |
 | ET en Marcha | En la diapositiva 8, pestañas «Vista Master» y «Vista Junior» con capturas de las pantallas más relevantes; un clic las amplía |
-| Carrete de logos | En la diapositiva 10 avanza solo; se detiene al pasar el cursor o con el botón «Pausar» |
-| Ir a una diapositiva | Agregar `#número` a la dirección, por ejemplo `index.html#16` |
+| Carrete de logos | En la diapositiva 11 avanza solo; se detiene al pasar el cursor o con el botón «Pausar» |
+| Ir a una diapositiva | Agregar `#número` a la dirección, por ejemplo `index.html#17` |
 | Exportar a PDF | Ctrl + P y elegir «Guardar como PDF» (una diapositiva por página, horizontal) |
 
 ## Estructura
 
 ```
-index.html        contenido de las 27 diapositivas
+index.html        contenido de las 28 diapositivas
 css/styles.css    diseño (lienzo de 1280 x 720 que se escala a la ventana)
 js/app.js         navegación, vista general, imágenes ampliadas y pestañas
 assets/           imágenes (WebP y PNG) y logo de la Unidad
