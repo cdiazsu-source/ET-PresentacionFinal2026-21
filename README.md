@@ -18,7 +18,7 @@ Es la versión web de la presentación de 29 diapositivas, hecha solo con HTML, 
 | Vista general | Tecla `G` o botón ▦ |
 | Pantalla completa | Tecla `F` o botón ⛶ |
 | Ampliar una imagen | Clic sobre ella (Esc para cerrar) |
-| 19 proyectos al 100 % | En la diapositiva 8, los proyectos por frente de trabajo |
+| 18 proyectos al 100 % | En la diapositiva 8, los proyectos por frente de trabajo |
 | Cursos Libres | En la diapositiva 22, pestañas con los tres lanzamientos |
 | Gráficas de proyectos | En la diapositiva 10, barras de proyectos completados por cada área con la que se articula y una dona con la distribución de los 61 proyectos |
 | ET en Marcha | En la diapositiva 9, pestañas «Vista Master» y «Vista Junior» con capturas de las pantallas más relevantes; un clic las amplía |
@@ -40,7 +40,7 @@ Para cambiar un texto basta con editar su `<section class="slide">` en `index.ht
 ## Contenido
 
 1. Presentación del área: estrategias tecnológicas del semestre y equipo.
-2. Proyectos y actividades: los 19 proyectos al 100 %, ET en Marcha, Términos y Condiciones, identidad visual, redes sociales y LinkedIn, producción de contenido, microtalleres, seguimiento a profesores, salas de informática, Cursos Libres, apoyo a otras áreas, micrositio y memoria.
+2. Proyectos y actividades: los 18 proyectos al 100 %, ET en Marcha, Términos y Condiciones, identidad visual, redes sociales y LinkedIn, producción de contenido, microtalleres, seguimiento a profesores, salas de informática, Cursos Libres, apoyo a otras áreas, micrositio y memoria.
 3. Dificultades, recomendaciones y proyecciones.
 
 Las imágenes provienen de los repositorios de proyectos del área.
