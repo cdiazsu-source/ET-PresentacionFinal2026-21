@@ -19,6 +19,7 @@ Es la versión web de la presentación de 27 diapositivas, hecha solo con HTML, 
 | Pantalla completa | Tecla `F` o botón ⛶ |
 | Ampliar una imagen | Clic sobre ella (Esc para cerrar) |
 | Cursos Libres | En la diapositiva 20, pestañas con los tres lanzamientos |
+| Carrete de logos | En la diapositiva 10 avanza solo; se detiene al pasar el cursor o con el botón «Pausar» |
 | Ir a una diapositiva | Agregar `#número` a la dirección, por ejemplo `index.html#16` |
 | Exportar a PDF | Ctrl + P y elegir «Guardar como PDF» (una diapositiva por página, horizontal) |
 

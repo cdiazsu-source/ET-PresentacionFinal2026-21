@@ -224,6 +224,17 @@
     });
   });
 
+  /* ---------- Carrete de logos: pausar y reanudar ---------- */
+  var reelBtn = document.getElementById("reel-toggle");
+  if (reelBtn) {
+    reelBtn.addEventListener("click", function () {
+      var wrap = reelBtn.closest(".reel-wrap");
+      var paused = wrap.classList.toggle("paused");
+      reelBtn.setAttribute("aria-pressed", paused);
+      reelBtn.textContent = paused ? "Reanudar" : "Pausar";
+    });
+  }
+
   /* ---------- Teclado ---------- */
   document.addEventListener("keydown", function (e) {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
