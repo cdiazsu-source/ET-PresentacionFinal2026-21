@@ -425,3 +425,102 @@ figcaption { margin-top: 8px; font-size: 18px; color: var(--gray); text-align: c
 @media print { .vid-bar { display: none; } }
 
 .list.l27 { font-size: 27px; }
+
+/* ---------- Microtalleres: comparación entre semestres ---------- */
+.cmp { display: flex; flex-direction: column; gap: 14px; }
+.cmp-legend { display: flex; justify-content: flex-end; gap: 22px; font-size: 20px; font-weight: 700; color: var(--navy); }
+.cmp-legend i { display: inline-block; width: 18px; height: 18px; border-radius: 5px; margin-right: 8px; vertical-align: -2px; }
+.cmp-legend i.prev, .cmp-bar.prev { background: #9DB7D5; }
+.cmp-legend i.cur, .cmp-bar.cur { background: var(--navy); }
+.cmp-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 6px 22px; }
+.cmp-row { display: grid; grid-template-columns: 280px 1fr 130px; gap: 22px; align-items: center; padding: 10px 0; }
+.cmp-row + .cmp-row { border-top: 1px solid #e6e9f0; }
+.cmp-l { font-size: 23px; line-height: 1.15; font-weight: 700; color: var(--navy); }
+.cmp-bars { display: flex; flex-direction: column; gap: 6px; }
+.cmp-track { height: 30px; }
+.cmp-bar { height: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end; padding-right: 10px; min-width: 52px;
+  transform-origin: left center; transform: scaleX(0); transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+.slide.active .cmp-bar { transform: scaleX(1); }
+.cmp-bar.prev b { color: var(--ink); } .cmp-bar b { color: #fff; font-size: 19px; }
+.cmp-d { white-space: nowrap; justify-self: end; font-size: 26px; font-weight: 700; padding: 4px 14px; border-radius: 18px; background: var(--navy); color: var(--yellow); }
+.cmp-note { margin: 0; font-size: 19px; line-height: 1.3; color: var(--gray); font-style: italic; }
+.ov-thumb .cmp-bar { transform: none; transition: none; }
+@media (prefers-reduced-motion: reduce) { .cmp-bar { transform: none; transition: none; } }
+@media print { .cmp-bar { transform: none; transition: none; } }
+
+/* ---------- Microtalleres: asistentes por facultad (círculo) ---------- */
+.fd { display: grid; grid-template-columns: 440px 1fr; gap: 56px; align-items: center; }
+.fd > * { min-width: 0; }
+.fd-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+.fd-card svg { display: block; width: 100%; height: auto; }
+.fd-seg { fill: none; stroke-width: 34; stroke-dasharray: 0 440; transition: stroke-dasharray 1.1s cubic-bezier(.2,.7,.2,1); }
+.slide.active .fd-seg { stroke-dasharray: var(--len) 440; }
+.fd-n { font-size: 30px; font-weight: 700; fill: var(--navy); }
+.fd-t { font-size: 12px; font-weight: 700; fill: var(--gray); }
+.fd-leg { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.fd-leg li { display: grid; grid-template-columns: 30px 1fr auto; gap: 16px; align-items: center; font-size: 34px; color: var(--ink); }
+.fd-leg li::before { content: none; }
+.fd-leg i { width: 30px; height: 30px; border-radius: 8px; }
+.fd-leg b { font-size: 44px; color: var(--navy); }
+.ov-thumb .fd-seg { stroke-dasharray: var(--len) 440; transition: none; }
+@media (prefers-reduced-motion: reduce) { .fd-seg { stroke-dasharray: var(--len) 440; transition: none; } }
+@media print { .fd-seg { stroke-dasharray: var(--len) 440; transition: none; } }
+
+/* ---------- Salas de informática: demostración animada del plano ---------- */
+.sala { display: grid; grid-template-columns: 810px 1fr; gap: 22px; align-items: stretch; }
+.sala > * { min-width: 0; }
+.sala-main { display: flex; flex-direction: column; gap: 8px; }
+.sala-steps { display: flex; gap: 8px; }
+.sala-steps button { flex: 1; font: 700 15px var(--font); color: var(--navy); background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 6px 4px; cursor: pointer; white-space: nowrap; }
+.sala-steps button.on { background: var(--navy); border-color: var(--navy); color: var(--yellow); }
+.sala-steps button:hover:not(.on) { border-color: var(--navy); }
+.sala-plan { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 6px; }
+.sala-plan svg { display: block; width: 100%; height: auto; }
+.sala-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 15px; color: var(--gray); font-style: italic; }
+.seat { cursor: pointer; transition: opacity .3s; transform-box: fill-box; transform-origin: center; }
+.seat .body { fill: #fff; stroke: var(--c); stroke-width: 2.5; transition: fill .25s, stroke .25s; }
+.seat .num { fill: currentColor; }
+.seat .ring, .seat .badge { display: none; }
+.seat .badge circle { fill: var(--sw, #16A34A); }
+.seat.on .body { fill: color-mix(in srgb, var(--sw) 16%, #fff); stroke: var(--sw); }
+.seat.on .num { fill: var(--sw); }
+.seat.on .badge { display: block; }
+.seat.pend .body { stroke: #F59E0B; stroke-dasharray: 6 4; }
+.seat.pend .ring { display: block; }
+.seat.dim { opacity: .28; }
+.seat.sel .body { stroke-width: 6; stroke: var(--navy); }
+.seat.bad .body { fill: #dc262633; stroke: #DC2626; stroke-width: 5; }
+.sala-plan svg.intro .seat { animation: seatpop .5s both; animation-delay: calc(var(--i) * 50ms); }
+@keyframes seatpop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+.sala-plan .cur { transition: transform 1s cubic-bezier(.45,.05,.25,1); pointer-events: none; }
+.sala-plan .pulse { opacity: 0; pointer-events: none; transform-box: fill-box; transform-origin: center; }
+.sala-plan .pulse.go { animation: salaring .8s ease-out; }
+@keyframes salaring { from { opacity: 1; transform: scale(.4); } to { opacity: 0; transform: scale(2.4); } }
+.sala-panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; overflow: hidden; }
+.sala-panel h3 { margin: 0 0 4px; font-size: 25px; color: var(--navy); }
+.sala-panel h3.red { color: #b91c1c; }
+.sp-sub { margin: 0 0 10px; font-size: 17px; color: var(--gray); line-height: 1.25; }
+.sp-list { list-style: none; margin: 6px 0 12px; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+.sp-list li { font-size: 19px; line-height: 1.22; padding-left: 20px; position: relative; }
+.sp-list li::before { content: ""; position: absolute; left: 0; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--yellow); border: 2px solid var(--navy); }
+.sp-leg { display: flex; gap: 12px; flex-wrap: wrap; font-size: 15px; color: var(--gray); }
+.sp-leg i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; }
+.sp-sw { display: flex; flex-direction: column; gap: 6px; }
+.sp-row { display: grid; grid-template-columns: 14px 1fr auto; gap: 10px; align-items: center; font: 500 18px var(--font); text-align: left; background: #f6f7fa; border: 2px solid transparent; border-radius: 9px; padding: 6px 10px; cursor: pointer; color: var(--ink); }
+.sp-row i { width: 14px; height: 14px; border-radius: 4px; background: var(--sw); }
+.sp-row b { color: var(--navy); }
+.sp-row.on { background: color-mix(in srgb, var(--sw) 14%, #fff); border-color: var(--sw); }
+.sp-note { margin: 8px 0 0; font-size: 14px; color: var(--gray); font-style: italic; }
+.sp-field { background: #f6f7fa; border-radius: 8px; padding: 6px 10px; margin-bottom: 8px; font-size: 18px; line-height: 1.2; min-height: 36px; }
+.sp-field small { display: block; font-size: 12px; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: .03em; }
+.sp-card { border: 1px solid var(--line); border-radius: 9px; padding: 4px 10px; margin-bottom: 8px; }
+.sp-line { display: flex; justify-content: space-between; align-items: center; font-size: 17px; padding: 3px 0; }
+.sp-line b { font-size: 13px; padding: 2px 8px; border-radius: 10px; color: #fff; }
+.sp-line .ok { background: #16A34A; } .sp-line .pe { background: #F59E0B; } .sp-line .no { background: #8b93a3; }
+.sp-sel { margin: 0 0 8px; font-size: 18px; font-weight: 700; color: #b91c1c; }
+.sp-send { display: inline-block; font-size: 17px; font-weight: 700; padding: 7px 16px; border-radius: 9px; background: #dc262655; color: #fff; }
+.sp-send.ready { background: #DC2626; }
+.sp-msg { margin: 8px 0 0; font-size: 18px; font-weight: 700; color: var(--navy); min-height: 24px; }
+.ov-thumb .seat { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .sala-plan svg.intro .seat { animation: none; } .sala-plan .cur { transition: none; } }
+@media print { .sala-plan .cur, .sala-plan .pulse { display: none; } }
