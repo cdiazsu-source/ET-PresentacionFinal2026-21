@@ -355,7 +355,7 @@ figcaption { margin-top: 8px; font-size: 18px; color: var(--gray); text-align: c
 .btrack { height: 32px; background: #EEF1F6; border-radius: 8px; overflow: hidden; }
 .bfill { height: 100%; display: flex; }
 .seg { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 18px; transform: scaleX(0); transform-origin: left; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
-.seg.c { background: var(--gc); } .seg.e { background: var(--ge); } .seg.p { background: var(--gp); color: var(--ink); }
+.seg.c { background: var(--gc); } .seg.e { background: var(--ge); } .seg.g { background: #9DB7D5; color: var(--ink); } .seg.p { background: var(--gp); color: var(--ink); }
 .slide.active .seg { transform: none; }
 .seg:hover { filter: brightness(1.15); }
 .bs { font-size: 19px; font-weight: 700; color: var(--navy); text-align: right; }
