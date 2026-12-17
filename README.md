@@ -1,0 +1,46 @@
+# Informe Final Estrategias Tecnológicas 2026-2
+
+Presentación interactiva del informe final del área de **Estrategias Tecnológicas**, Unidad de Informática de la Facultad de Ciencias Económicas, Universidad Nacional de Colombia (UIFCE), semestre 2026-2.
+
+Es la versión web de la presentación de 27 diapositivas, hecha solo con HTML, CSS y JavaScript, sin librerías ni proceso de compilación.
+
+## Cómo verla
+
+- **En línea:** si el repositorio tiene GitHub Pages activado (rama `main`, carpeta raíz), la presentación queda en `https://cdiazsu-source.github.io/ET-PresentacionFinal2026-21/`.
+- **En tu equipo:** abre `index.html` en el navegador. No necesita servidor.
+
+## Cómo usarla
+
+| Acción | Cómo |
+|---|---|
+| Avanzar o retroceder | Flechas del teclado, barra espaciadora, Re Pág y Av Pág, botones inferiores o deslizar con el dedo |
+| Primera o última diapositiva | Inicio y Fin |
+| Vista general | Tecla `G` o botón ▦ |
+| Pantalla completa | Tecla `F` o botón ⛶ |
+| Ampliar una imagen | Clic sobre ella (Esc para cerrar) |
+| Cursos Libres | En la diapositiva 20, pestañas con los tres lanzamientos |
+| Ir a una diapositiva | Agregar `#número` a la dirección, por ejemplo `index.html#16` |
+| Exportar a PDF | Ctrl + P y elegir «Guardar como PDF» (una diapositiva por página, horizontal) |
+
+## Estructura
+
+```
+index.html        contenido de las 27 diapositivas
+css/styles.css    diseño (lienzo de 1280 x 720 que se escala a la ventana)
+js/app.js         navegación, vista general, imágenes ampliadas y pestañas
+assets/           imágenes (WebP y PNG) y logo de la Unidad
+```
+
+Para cambiar un texto basta con editar su `<section class="slide">` en `index.html`. Las diapositivas se numeran por su orden en el archivo.
+
+## Contenido
+
+1. Presentación del área: estrategias tecnológicas del semestre y equipo.
+2. Proyectos y actividades: ET en Marcha, Términos y Condiciones, identidad visual, redes sociales y LinkedIn, producción de contenido, microtalleres, seguimiento a profesores, salas de informática, Cursos Libres, apoyo a otras áreas, micrositio y memoria.
+3. Dificultades, recomendaciones y proyecciones.
+
+Las imágenes provienen de los repositorios de proyectos del área.
+
+## Contacto de la Unidad
+
+uniic_bog@unal.edu.co · Tel: 3165000, ext. 12301
