@@ -22,7 +22,9 @@ Es la versión web de la presentación de 29 diapositivas, hecha solo con HTML, 
 | Cursos Libres | En la diapositiva 22, pestañas con los tres lanzamientos |
 | Gráficas de proyectos | En la diapositiva 10, barras de proyectos completados por cada área con la que se articula y una dona con la distribución de los 61 proyectos |
 | ET en Marcha | En la diapositiva 9, pestañas «Vista Master» y «Vista Junior» con capturas de las pantallas más relevantes; un clic las amplía |
-| Carrete de logos | En la diapositiva 12 avanza (y el carrete de perfiles de LinkedIn, en la 14) solo; se detiene al pasar el cursor o con el botón «Pausar» |
+| Ruleta de la UIFCE | En la diapositiva 12, video de 44 s que se reproduce solo y se detiene en cada una de las siete áreas; con botones Pausar, Reiniciar y Activar sonido |
+| Carretes | El de logos (diapositiva 12, más pequeño) y el de perfiles de LinkedIn (14) avanzan solos; se detienen al pasar el cursor o con «Pausar» |
+| Botón «Ver proyecto» | En la franja de título de las diapositivas de proyectos que tienen repositorio; abre el sitio publicado en una pestaña nueva |
 | Ir a una diapositiva | Agregar `#número` a la dirección, por ejemplo `index.html#17` |
 | Exportar a PDF | Ctrl + P y elegir «Guardar como PDF» (una diapositiva por página, horizontal) |
 
